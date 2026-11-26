@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile | Santiago Mejía</title>
+    <title>Santiago Mejía | Engineering Physics</title>
+    <meta name="description" content="Selected projects in computational physics, engineering, and quantitative finance by Santiago Mejía.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="assets/images/cover_2.png" type="image/x-icon">
 </head>
@@ -12,22 +13,80 @@
 <nav class="navbar">
     <a href="index.html" class="nav-brand">Santiago Mejía</a>
     <ul class="nav-links">
-        <li><a href="index.html" class="active">Profile</a></li>
-        <li><a href="work.html">Work</a></li>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="research.html">Research</a></li>
+        <li><a href="cv/Santiago_Mejia_CV.pdf">CV</a></li>
     </ul>
 </nav>
 
-<section class="hero">
-    <h1>Santiago Mejía</h1>
-    <img src="assets/images/cover_2.png" alt="Julia Set Visualization">
-    <p class="subtitle">
-        Engineering Physics Student @ Tec de Monterrey
-    </p>
+<main>
+<section class="hero" aria-labelledby="intro">
+    <div>
+        <p class="eyebrow">Engineering Physics at Tec de Monterrey</p>
+        <h1 id="intro">Santiago Mejía</h1>
+        <p class="subtitle">I build computational models for physical and financial systems, with a focus on dynamical systems, simulation, and machine learning.</p>
+        <a class="hero-link" href="#selected-projects">Explore the projects</a>
+    </div>
+    <figure class="hero-figure">
+        <img src="assets/images/cover_2.png" width="515" height="516" alt="A fractal visualization of a Julia set">
+        <figcaption>Julia set <span>Complex dynamics</span></figcaption>
+    </figure>
 </section>
 
-<section class="profile fade-in">
+<section class="showcase" id="selected-projects" aria-labelledby="showcase-title">
+    <header class="section-heading">
+        <h2 id="showcase-title">Selected projects</h2>
+        <a href="projects.html">All projects</a>
+    </header>
+    <div class="widget-grid">
+        <article class="project-widget" data-image-widget>
+            <header class="widget-label">Experimental optics</header>
+            <figure class="widget-media" id="fringe-view">
+                <img src="Projects/fringe_projection_2.png" alt="Surface reconstructed from fringe projection" data-image-view="surface">
+                <img src="Projects/fringe_projection_1.png" alt="Fringe patterns projected onto the test object" data-image-view="fringes" loading="lazy" hidden>
+            </figure>
+            <div class="widget-toolbar" role="group" aria-label="Optics preview" hidden>
+                <button type="button" aria-controls="fringe-view" aria-pressed="true" data-image-choice="surface">Surface</button>
+                <button type="button" aria-controls="fringe-view" aria-pressed="false" data-image-choice="fringes">Fringes</button>
+            </div>
+            <div class="widget-copy">
+                <h3><a href="projects.html#fringe-projection">3D reconstruction</a></h3>
+                <p>Recovering the shape of an object from projected patterns.</p>
+            </div>
+        </article>
+        <article class="project-widget">
+            <header class="widget-label">Computational mechanics</header>
+            <div class="widget-media widget-video">
+                <video controls muted loop playsinline preload="metadata" aria-label="Rotary cutter dynamics simulation">
+                    <source src="Projects/animation_lagrangian.mp4" type="video/mp4">
+                    <a href="Projects/animation_lagrangian.mp4">Open the rotary cutter simulation</a>
+                </video>
+            </div>
+            <div class="widget-copy">
+                <h3><a href="projects.html#rotary-cutter">Rotary cutter dynamics</a></h3>
+                <p>Simulating the motion of a rotating disk and its blades.</p>
+            </div>
+        </article>
+        <article class="project-widget">
+            <header class="widget-label">Quantitative finance</header>
+            <figure class="widget-media widget-chart">
+                <img src="Projects/riskgate_1.png" alt="Distribution of profit and loss per contract">
+            </figure>
+            <div class="widget-toolbar"><a href="Projects/riskgate_1.png">View full chart</a></div>
+            <div class="widget-copy">
+                <h3><a href="projects.html#riskgate">RiskGate</a></h3>
+                <p>Portfolio and options risk analysis with backtests and Monte Carlo simulations.</p>
+            </div>
+        </article>
+    </div>
+    <a class="research-note" href="research.html">
+        <span class="eyebrow">Research preprint</span>
+        <span>Numerical integration for dissipative systems</span>
+    </a>
+</section>
+
+<section class="profile">
     <h2>About Me</h2>
     <p>
         I am a Physics Engineering student with experience developing computational and ML models, simulation workflows, and data-driven tools for industrial and financial systems.  My background includes FEM analysis, automation for digital twins, research on computational methods, statistical analysis for large datasets, and financial research for portfolio management.
@@ -36,11 +95,12 @@
         My current research spans nonlinear dynamical systems, Koopman and transfer-operator methods, data-driven modeling and control, and theoretical work in contact Hamiltonians and ML, implemented in Python, Julia, and MATLAB. I am particularly interested in the intersection of physics, optimization, and machine learning, with applications ranging from advanced simulation to quantitative finance.
     </p>
 </section>
+</main>
 
 <footer>
     hi thank you for visiting! :D
 </footer>
 
-<script src="js/animations.js"></script>
+<script src="js/project-widgets.js" defer></script>
 </body>
 </html>
