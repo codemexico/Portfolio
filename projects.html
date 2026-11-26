@@ -19,249 +19,346 @@
     </ul>
 </nav>
 
-<header class="page-header">
+<header class="page-header collage-heading">
     <h1>Projects</h1>
     <p class="page-description">
-        Applied engineering, scientific computing, and instrumentation projects: physics-based modeling, numerical methods, machine learning, and computational tools developed for diverse applications.
+        Simulations, experiments, and software across physics, engineering, and finance.
     </p>
 </header>
 
-<section class="projects-container">
-
-    <!-- RiskGate -->
-    <div class="project-card slide-in" id="riskgate">
-        <h2>RiskGate: Portfolio and Options Risk System</h2>
-
-        <p>
-            Co-developed a Python-based decision-support system integrating equity backtesting, Black–Scholes option valuation with GARCH volatility, statistical arbitrage, position sizing, and automated paper trading through Alpaca.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            The system produces a 0–100 approval score combining market regime, technical signals, option quality, and process discipline, with hard stops and risk-budget-based sizing. Strategies were evaluated across nine equities using 2022–2026 market data, 10,000 Monte Carlo simulations, and paper-trading experiments, while documenting concentration, execution, and model risks.
-        </p>
-
-    </div>
-
-    <!-- Fringe Projection Profilometry -->
-    <div class="project-card slide-in" id="fringe-projection">
-        <h2>3D Reconstruction by Fringe Projection Profilometry</h2>
-
-        <p>
-            Design and implementation of an optical profilometry method that reconstructs
-            the three-dimensional shape of real objects from projected fringe patterns. The system
-            combines an experimental projection setup with a complete numerical processing chain.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            Four-step phase-shifting was used to extract the wrapped phase, followed by phase
-            unwrapping, geometric calibration, and a height model to convert phase into physical
-            depth. Robust filtering and object masking were applied to clean the measurements, and
-            the method was validated against a reference sphere to quantify reconstruction accuracy.
-        </p>
-
-
-
-        <div class="media-grid">
-            <img src="Projects/fringe_projection_1.png" alt="Projected Fringe Patterns">
-            <img src="Projects/fringe_projection_2.png" alt="3D Reconstructions">
-        </div>
-    </div>
-
-    <!-- Rotary Cutter - John Deere -->
-    <div class="project-card slide-in" id="rotary-cutter">
-        <h2>Rotary Cutter Dynamic Model</h2>
-        
-        <p>
-            Complete dynamic modeling of a rotary cutter system using the Euler–Lagrange formalism 
-            with dissipative Rayleigh terms. The system is modeled as a set of coupled nonlinear 
-            differential equations describing the rotational motion of the disk and blades under 
-            realistic operating conditions. The project was sold to John Deere´s R&D Team.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            Numerical integration via fourth-order Runge-Kutta (RK4) to simulate the system's response, 
-            enabling analysis of torque requirements, blade dynamics, and energy dissipation. The model 
-            bridges theoretical mechanics with an applied industrial context. 
-        </p>
-
-
-        <div class="media-container">
-            <video autoplay loop muted playsinline>
-                <source src="Projects/animation_lagrangian.mp4" type="video/mp4">
+<main class="project-collage" aria-label="Project gallery">
+    <article class="project-tile" id="lefeos">
+        <div class="collage-media">
+            <video controls muted playsinline preload="none" width="800" height="800"
+                poster="Projects/lefeos_gauge_deformation.webp" aria-label="Radial gauge pulse">
+                <source src="Projects/lefeos_gauge_deformation.mp4" type="video/mp4">
+                <a href="Projects/lefeos_gauge_deformation.mp4">Open the video</a>
             </video>
+            <button class="tile-play" type="button" aria-label="Play LEFEoS simulation" hidden>Play</button>
         </div>
-    </div>
+        <div class="tile-copy">
+            <h2>LEFEoS: Gauge Deformation</h2>
+            <p>A traveling radial pulse moves through a coordinate grid.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for LEFEoS: Gauge Deformation">Project details</summary>
+                <div class="tile-details">
+                    <p>The same radial displacement is applied to each ring at its original radius. Blue marks the rings with the greatest displacement as the pulse moves outward.</p>
 
-        <div class="project-card slide-in">
-        <h2>Heat Diffusion in Steel Annealing</h2>
-        
-        <p>
-            Numerical modeling of heat diffusion in steel coils during the annealing process used 
-            in industrial bell furnaces. A physically motivated diffusion model was implemented to 
-            capture the transient thermal behavior of the material under controlled furnace conditions.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            The project emphasizes the relationship between thermal diffusivity, geometry, and process time, 
-            providing insight into how annealing duration can be optimized without compromising material quality. 
-            Results are supported by visual animations illustrating the evolution of the temperature field.
-        </p>
-
-        <div class="media-grid">
-            <img src="Projects/animation_difussivemodel.gif" alt="Heat Diffusion Animation">
-            <img src="Projects/coldyhot.png" alt="Point">
+                    <div class="links">
+                        <a href="Projects/geodesic_perturbation_1.png">Quadrupolar trajectory</a>
+                        <a href="Projects/geodesic_perturbation_2.png">Time-dependent axisymmetric case</a>
+                    </div>
+                </div>
+            </details>
         </div>
+    </article>
 
-    </div>
-
-
-
-    <!-- Telescope -->
-    <div class="project-card slide-in">
-        <h2>Optical Telescope Construction</h2>
-        
-        <p>
-            Complete design, construction, calibration, and characterization of a functional optical telescope. 
-            The project includes theoretical calculations of magnification, focal lengths, and resolution, as 
-            well as ray-tracing simulations based on the physical dimensions of the prototype.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            Experimental calibration techniques were applied to quantify measurement uncertainty and image quality. 
-            The project documents both the theoretical framework and experimental methodology, supported by 
-            original photographs of the telescope and observed astronomical objects.
-        </p>
-
-
-        <div class="media-grid">
-            <img src="Projects/photo_1_telescope.png" alt="Telescope Construction">
-            <img src="Projects/photo_2_telescope.png" alt="Telescope Observation">
+    <article class="project-tile" id="fringe-projection">
+        <div class="collage-media">
+            <img src="Projects/fringe_projection_2.png" width="1499" height="1478" alt="Surfaces reconstructed from fringe projection">
         </div>
-    </div>
+        <div class="tile-copy">
+            <h2>3D Reconstruction</h2>
+            <p>Recovering surface depth from projected fringe patterns.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for 3D Reconstruction">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Design and implementation of an optical profilometry method that reconstructs
+                        the three-dimensional shape of real objects from projected fringe patterns. The system
+                        combines an experimental projection setup with a complete numerical processing chain.
+                    </p>
 
-    <!-- Wireless Luminance Meter -->
-    <div class="project-card slide-in">
-        <h2>Wireless Luminance Meter for Displays</h2>
+                    <span class="label">Approach</span>
 
-        <p>
-            Design and construction of a handheld wireless instrument for measuring display luminance,
-            combining a VEML7700 digital sensor with an LDR reference on an Arduino UNO R4 WiFi. The
-            device includes an LCD, LED range indicators, and a 3D-printed ergonomic housing, and was
-            validated through an experimental characterization of linearity, hysteresis, repeatability,
-            and uncertainty.
-        </p>
+                    <p class="content">
+                        Four-step phase-shifting was used to extract the wrapped phase, followed by phase
+                        unwrapping, geometric calibration, and a height model to convert phase into physical
+                        depth. Robust filtering and object masking were applied to clean the measurements, and
+                        the method was validated against a reference sphere to quantify reconstruction accuracy.
+                    </p>
 
-        <span class="label">My Role</span>
-        <p class="content">
-            I was mainly responsible for the software and connectivity: the microcontroller code for
-            acquisition, processing, and state indication; the wireless link that logs measurements to
-            the ThingSpeak IoT platform; and the visualization interfaces, including a MATLAB GUI and
-            a custom live web dashboard.
-        </p>
-
-
-        <div class="media-grid">
-            <img src="Projects/luminancia.png" alt="CAD render of the luminance meter prototype">
+                    <div class="media-grid">
+                        <img alt="Projected Fringe Patterns" loading="lazy" src="Projects/fringe_projection_1.png">
+                    </div>
+                </div>
+            </details>
         </div>
-    </div>
+    </article>
 
-    <!-- Exoplanet Detection -->
-    <div class="project-card slide-in">
-        <h2>Exoplanet Detection Using Neural Networks</h2>
-
-        <p>
-            Implementation of an automated pipeline for the classification of exoplanet transit signals
-            from TESS light-curve data. Physical preprocessing techniques, including detrending and period
-            detection, are combined with a one-dimensional convolutional neural network (CNN).
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            The model outputs probabilistic classifications distinguishing confirmed exoplanets from
-            false positives. The project demonstrates the integration of astrophysical theory with
-            modern machine learning, visual outputs, and a standalone executable application.
-        </p>
-
-    
-
-
-        <div class="links">
-            <a href="https://drive.google.com/file/d/1gtfSsxijIqjPU6zQeXruKEeCfgh9GpUu/view?usp=sharing" target="_blank">Download Application</a>
+    <article class="project-tile" id="optical-telescope">
+        <div class="collage-media">
+            <img src="Projects/photo_1_telescope.png" width="874" height="308" alt="Photograph of the telescope construction">
         </div>
-    </div>
+        <div class="tile-copy">
+            <h2>Optical Telescope</h2>
+            <p>Building and calibrating a telescope from its optical design.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Optical Telescope">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Complete design, construction, calibration, and characterization of a functional optical telescope.
+                        The project includes theoretical calculations of magnification, focal lengths, and resolution, as
+                        well as ray-tracing simulations based on the physical dimensions of the prototype.
+                    </p>
 
-    <!-- Stochastic Optimization - Inventory and Pricing -->
-    <div class="project-card slide-in">
-        <h2>Data-Driven Stochastic Optimization of Inventory and Pricing Policies</h2>
-        
-        <p>
-            An integrated framework for the stochastic optimization of inventory management and pricing 
-            strategies in a real-world economic system. The methodology combines predictive modeling, 
-            Monte Carlo simulation, and hybrid optimization techniques to address uncertainty and 
-            variability in demand.
-        </p>
+                    <span class="label">Approach</span>
 
-        <span class="label">Approach</span>
-        <p class="content">
-            A neural network model forecasts demand based on historical data, capturing nonlinear 
-            relationships and temporal patterns. These predictions are embedded into a stochastic 
-            simulation of daily operations, evaluating system performance under fluctuating conditions. 
-            Optimization is performed using a genetic algorithm to explore the decision space, followed 
-            by simulated annealing to refine solutions and improve convergence. The framework provides 
-            a scalable and generalizable approach to multi-objective optimization, balancing profitability 
-            and operational stability.
-        </p>
+                    <p class="content">
+                        Experimental calibration techniques were applied to quantify measurement uncertainty and image quality.
+                        The project documents both the theoretical framework and experimental methodology, supported by
+                        original photographs of the telescope and observed astronomical objects.
+                    </p>
 
-        <div class="media-grid">
-            <img src="Projects/demandagas_1.png" alt="Demand Prediction Model">
-            <img src="Projects/demandagas_2.png" alt="Optimization Results">
+                    <div class="media-grid">
+                        <img alt="Telescope Observation" loading="lazy" src="Projects/photo_2_telescope.png">
+                    </div>
+                </div>
+            </details>
         </div>
-        <a href="https://drive.google.com/file/d/163dI8oOURmp0W8Xrh4KPj7qDcF2ntN_u/view?usp=sharing" 
-           class="project-link" target="_blank" rel="noopener noreferrer">
-            View Application
-        </a>
-    </div>
+    </article>
 
-    <!-- Simulated Annealing - Packing Fraction -->
-    <div class="project-card slide-in">
-        <h2>Stochastic Optimization of Packing Fraction Using Simulated Annealing</h2>
-        
-        <p>
-            Development of a simulated-compression algorithm for maximizing the packing fraction of hard 
-            disks confined within a two-dimensional box. The algorithm determines dense, non-overlapping 
-            configurations by stochastically optimizing both particle positions and the effective size 
-            of the containing domain.
-        </p>
-
-        <span class="label">Approach</span>
-        <p class="content">
-            The algorithm proposes random displacements of particles, followed by an evaluation of an 
-            objective function that penalizes overlaps and inefficient spatial arrangements. Configuration 
-            updates are accepted or rejected according to a Metropolis-type criterion. A compression 
-            mechanism gradually reduces the confining box size, coupling configurational optimization 
-            with geometric compression. As the temperature decreases, the algorithm transitions from 
-            exploratory stochastic motion to deterministic refinement, converging toward configurations 
-            with high packing fraction.
-        </p>
-
-
-        <div class="media-grid">
-            <img src="Projects/annealing_1.png" alt="Packing Configuration">
-            <img src="Projects/annealing_2.png" alt="Annealing Convergence">
+    <article class="project-tile" id="riskgate">
+        <div class="collage-media">
+            <img src="Projects/riskgate_1.png" width="721" height="450" alt="Distribution of profit and loss per contract">
         </div>
-    </div>
+        <div class="tile-copy">
+            <h2>RiskGate</h2>
+            <p>Portfolio and options risk analysis in Python.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for RiskGate">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Co-developed a Python-based decision-support system integrating equity backtesting, Black–Scholes option valuation with GARCH volatility, statistical arbitrage, position sizing, and automated paper trading through Alpaca.
+                    </p>
 
-</section>
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        The system produces a 0–100 approval score combining market regime, technical signals, option quality, and process discipline, with hard stops and risk-budget-based sizing. Strategies were evaluated across nine equities using 2022–2026 market data, 10,000 Monte Carlo simulations, and paper-trading experiments, while documenting concentration, execution, and model risks.
+                    </p>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="rotary-cutter">
+        <div class="collage-media">
+            <video controls muted playsinline preload="none" width="640" height="480"
+                poster="Projects/rotary_cutter_preview.webp" aria-label="Rotary cutter dynamics simulation">
+                <source src="Projects/animation_lagrangian.mp4" type="video/mp4">
+                <a href="Projects/animation_lagrangian.mp4">Open the video</a>
+            </video>
+            <button class="tile-play" type="button" aria-label="Play rotary cutter simulation" hidden>Play</button>
+        </div>
+        <div class="tile-copy">
+            <h2>Rotary Cutter Dynamics</h2>
+            <p>Simulating the motion and torque of a disk and its blades.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Rotary Cutter Dynamics">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Complete dynamic modeling of a rotary cutter system using the Euler–Lagrange formalism
+                        with dissipative Rayleigh terms. The system is modeled as a set of coupled nonlinear
+                        differential equations describing the rotational motion of the disk and blades under
+                        realistic operating conditions. The project was sold to John Deere´s R&amp;D Team.
+                    </p>
+
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        Numerical integration via fourth-order Runge-Kutta (RK4) to simulate the system's response,
+                        enabling analysis of torque requirements, blade dynamics, and energy dissipation. The model
+                        bridges theoretical mechanics with an applied industrial context.
+                    </p>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="exoplanet-detection">
+        <div class="collage-media">
+            <img src="Projects/exoplanet_transit.png" width="1800" height="760" alt="Exoplanet transit light curve" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Exoplanet Detection</h2>
+            <p>Classifying transit signals in TESS light curves.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Exoplanet Detection">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Implementation of an automated pipeline for the classification of exoplanet transit signals
+                        from TESS light-curve data. Physical preprocessing techniques, including detrending and period
+                        detection, are combined with a one-dimensional convolutional neural network (CNN).
+                    </p>
+
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        The model outputs probabilistic classifications distinguishing confirmed exoplanets from
+                        false positives. The project demonstrates the integration of astrophysical theory with
+                        modern machine learning, visual outputs, and a standalone executable application.
+                    </p>
+
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/1gtfSsxijIqjPU6zQeXruKEeCfgh9GpUu/view?usp=sharing" rel="noopener noreferrer" target="_blank">Download Application</a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="steel-annealing">
+        <div class="collage-media">
+            <video controls muted playsinline preload="none" width="1350" height="1080"
+                poster="Projects/steel_annealing_preview.webp" aria-label="Heat diffusion in a steel coil during annealing">
+                <source src="Projects/steel_annealing.mp4" type="video/mp4">
+                <a href="Projects/steel_annealing.mp4">Open the video</a>
+            </video>
+            <button class="tile-play" type="button" aria-label="Play steel annealing simulation" hidden>Play</button>
+        </div>
+        <div class="tile-copy">
+            <h2>Heat Diffusion in Steel Annealing</h2>
+            <p>Modeling temperature changes in steel coils for Ternium.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Heat Diffusion in Steel Annealing">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Numerical modeling of heat diffusion in steel coils during the annealing process used
+                        in industrial bell furnaces. A physically motivated diffusion model was implemented to
+                        capture the transient thermal behavior of the material under controlled furnace conditions.
+                    </p>
+
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        The project emphasizes the relationship between thermal diffusivity, geometry, and process time,
+                        providing insight into how annealing duration can be optimized without compromising material quality.
+                        Results are supported by visual animations illustrating the evolution of the temperature field.
+                    </p>
+
+                    <div class="media-grid">
+                        <img alt="Point" loading="lazy" src="Projects/coldyhot.png">
+                    </div>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="luminance-meter">
+        <div class="collage-media">
+            <img src="Projects/luminancia.png" width="880" height="451" alt="CAD render of the luminance meter prototype" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Wireless Luminance Meter</h2>
+            <p>A handheld instrument with a live measurement dashboard.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Wireless Luminance Meter">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Design and construction of a handheld wireless instrument for measuring display luminance,
+                        combining a VEML7700 digital sensor with an LDR reference on an Arduino UNO R4 WiFi. The
+                        device includes an LCD, LED range indicators, and a 3D-printed ergonomic housing, and was
+                        validated through an experimental characterization of linearity, hysteresis, repeatability,
+                        and uncertainty.
+                    </p>
+
+                    <span class="label">My Role</span>
+
+                    <p class="content">
+                        I was mainly responsible for the software and connectivity: the microcontroller code for
+                        acquisition, processing, and state indication; the wireless link that logs measurements to
+                        the ThingSpeak IoT platform; and the visualization interfaces, including a MATLAB GUI and
+                        a custom live web dashboard.
+                    </p>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="packing-optimization">
+        <div class="collage-media">
+            <img src="Projects/annealing_1.png" width="623" height="605" alt="Optimized hard-disk packing configuration" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Simulated Annealing</h2>
+            <p>Optimizing the packing fraction of hard disks.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Simulated Annealing">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        Development of a simulated-compression algorithm for maximizing the packing fraction of hard
+                        disks confined within a two-dimensional box. The algorithm determines dense, non-overlapping
+                        configurations by stochastically optimizing both particle positions and the effective size
+                        of the containing domain.
+                    </p>
+
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        The algorithm proposes random displacements of particles, followed by an evaluation of an
+                        objective function that penalizes overlaps and inefficient spatial arrangements. Configuration
+                        updates are accepted or rejected according to a Metropolis-type criterion. A compression
+                        mechanism gradually reduces the confining box size, coupling configurational optimization
+                        with geometric compression. As the temperature decreases, the algorithm transitions from
+                        exploratory stochastic motion to deterministic refinement, converging toward configurations
+                        with high packing fraction.
+                    </p>
+
+                    <div class="media-grid">
+                        <img alt="Annealing Convergence" loading="lazy" src="Projects/annealing_2.png">
+                    </div>
+                </div>
+            </details>
+        </div>
+    </article>
+
+    <article class="project-tile" id="inventory-and-pricing">
+        <div class="collage-media">
+            <img src="Projects/demandagas_1.png" width="962" height="383" alt="Demand prediction model results" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Inventory and Pricing Optimization</h2>
+            <p>Modeling demand uncertainty with Monte Carlo simulation.</p>
+            <details name="project-details">
+                <summary aria-label="Project details for Inventory and Pricing Optimization">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        An integrated framework for the stochastic optimization of inventory management and pricing
+                        strategies in a real-world economic system. The methodology combines predictive modeling,
+                        Monte Carlo simulation, and hybrid optimization techniques to address uncertainty and
+                        variability in demand.
+                    </p>
+
+                    <span class="label">Approach</span>
+
+                    <p class="content">
+                        A neural network model forecasts demand based on historical data, capturing nonlinear
+                        relationships and temporal patterns. These predictions are embedded into a stochastic
+                        simulation of daily operations, evaluating system performance under fluctuating conditions.
+                        Optimization is performed using a genetic algorithm to explore the decision space, followed
+                        by simulated annealing to refine solutions and improve convergence. The framework provides
+                        a scalable and generalizable approach to multi-objective optimization, balancing profitability
+                        and operational stability.
+                    </p>
+
+                    <div class="media-grid">
+                        <img alt="Optimization Results" loading="lazy" src="Projects/demandagas_2.png">
+                    </div>
+
+                    <a class="project-link" href="https://drive.google.com/file/d/163dI8oOURmp0W8Xrh4KPj7qDcF2ntN_u/view?usp=sharing" rel="noopener noreferrer" target="_blank">
+                    View Application
+                    </a>
+                </div>
+            </details>
+        </div>
+    </article>
+</main>
 
 <footer>
     projects!
 </footer>
 
-<script src="js/animations.js"></script>
+<script src="js/project-widgets.js" defer></script>
 </body>
 </html>

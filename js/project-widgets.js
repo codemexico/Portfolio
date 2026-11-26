@@ -16,3 +16,18 @@ document.querySelectorAll('[data-image-widget]').forEach(widget => {
 
     toolbar.hidden = false;
 });
+
+document.querySelectorAll('.tile-play').forEach(button => {
+    const video = button.previousElementSibling;
+    video.controls = false;
+    button.hidden = false;
+
+    button.addEventListener('click', () => {
+        video.controls = true;
+        button.hidden = true;
+        video.focus();
+        video.play().catch(() => {
+            // Leave the native controls available if playback needs another attempt.
+        });
+    });
+});
