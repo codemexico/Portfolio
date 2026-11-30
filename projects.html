@@ -1,16 +1,17 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Santiago Mejía</title>
+    <title>Projects | Santiago Mejí­a</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/archive.css?v=popups-6">
     <link rel="icon" href="assets/images/cover_2.png" type="image/x-icon">
 </head>
 <body>
 
 <nav class="navbar">
-    <a href="index.html" class="nav-brand">Santiago Mejía</a>
+    <a href="index.html" class="nav-brand">Santiago Mejí­a</a>
     <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
@@ -22,38 +23,32 @@
 <header class="page-header collage-heading">
     <h1>Projects</h1>
     <p class="page-description">
-        Simulations, experiments, and software across physics, engineering, and finance.
+        these are some of the projects I have worked on. the layout is inspired on a rock vitrine from NHM Wien!
     </p>
 </header>
 
 <main class="project-collage" aria-label="Project gallery">
     <article class="project-tile" id="lefeos">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
-            <video controls muted playsinline preload="none" width="800" height="800"
-                poster="Projects/lefeos_gauge_deformation.webp" aria-label="Radial gauge pulse">
-                <source src="Projects/lefeos_gauge_deformation.mp4" type="video/mp4">
-                <a href="Projects/lefeos_gauge_deformation.mp4">Open the video</a>
-            </video>
-            <button class="tile-play" type="button" aria-label="Play LEFEoS simulation" hidden>Play</button>
+            <a class="lefeos-figure" href="Projects/geodesic_perturbation_1.png" aria-label="Open the complete LEFEoS quadrupolar geodesic figure">
+                <img src="Projects/geodesic_perturbation_1.png" width="1264" height="1480" alt="Quadrupolar geodesic trajectory with a curved orange path and numerical diagnostics">
+            </a>
         </div>
         <div class="tile-copy">
-            <h2>LEFEoS: Gauge Deformation</h2>
-            <p>A traveling radial pulse moves through a coordinate grid.</p>
+            <h2>LEFEoS: Geodesic Perturbations</h2>
+            <p>Tracing trajectories through perturbed geometries.</p>
             <details name="project-details">
-                <summary aria-label="Project details for LEFEoS: Gauge Deformation">Project details</summary>
+                <summary aria-label="Project details for LEFEoS: Geodesic Perturbations">Project details</summary>
                 <div class="tile-details">
-                    <p>The same radial displacement is applied to each ring at its original radius. Blue marks the rings with the greatest displacement as the pulse moves outward.</p>
-
-                    <div class="links">
-                        <a href="Projects/geodesic_perturbation_1.png">Quadrupolar trajectory</a>
-                        <a href="Projects/geodesic_perturbation_2.png">Time-dependent axisymmetric case</a>
-                    </div>
+                    <p>The figure shows a quadrupolar trajectory together with its normalization residual and relative drift.</p>
                 </div>
             </details>
         </div>
     </article>
 
     <article class="project-tile" id="fringe-projection">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <img src="Projects/fringe_projection_2.png" width="1499" height="1478" alt="Surfaces reconstructed from fringe projection">
         </div>
@@ -87,6 +82,7 @@
     </article>
 
     <article class="project-tile" id="optical-telescope">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <img src="Projects/photo_1_telescope.png" width="874" height="308" alt="Photograph of the telescope construction">
         </div>
@@ -119,8 +115,9 @@
     </article>
 
     <article class="project-tile" id="riskgate">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
-            <img src="Projects/riskgate_1.png" width="721" height="450" alt="Distribution of profit and loss per contract">
+            <img src="Projects/riskgate_distribution_preview.webp" width="900" height="660" alt="RiskGate profit and loss per contract, with approximate counts on a logarithmic scale">
         </div>
         <div class="tile-copy">
             <h2>RiskGate</h2>
@@ -129,20 +126,44 @@
                 <summary aria-label="Project details for RiskGate">Project details</summary>
                 <div class="tile-details">
                     <p>
-                        Co-developed a Python-based decision-support system integrating equity backtesting, Black–Scholes option valuation with GARCH volatility, statistical arbitrage, position sizing, and automated paper trading through Alpaca.
+                        Co-developed a Python-based decision-support system integrating equity backtesting, Black-Scholes option valuation with GARCH volatility, statistical arbitrage, position sizing, and automated paper trading through Alpaca.
                     </p>
 
                     <span class="label">Approach</span>
 
                     <p class="content">
-                        The system produces a 0–100 approval score combining market regime, technical signals, option quality, and process discipline, with hard stops and risk-budget-based sizing. Strategies were evaluated across nine equities using 2022–2026 market data, 10,000 Monte Carlo simulations, and paper-trading experiments, while documenting concentration, execution, and model risks.
+                        The system produces a 0-100 approval score combining market regime, technical signals, option quality, and process discipline, with hard stops and risk-budget-based sizing. Strategies were evaluated across nine equities using 2022-2026 market data, 10,000 Monte Carlo simulations, and paper-trading experiments, while documenting concentration, execution, and model risks.
                     </p>
                 </div>
             </details>
         </div>
     </article>
 
+    <article class="project-tile" id="equity-backtesting">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
+        <div class="collage-media">
+            <img src="Projects/equity_backtesting_preview.png" width="1200" height="761" alt="Notebook heatmap comparing Sharpe ratios across equities, three strategies, and buy and hold" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Equity Backtesting Engine</h2>
+            <p>Comparing trading strategies across nine equities in Python.</p>
+            <a class="figure-link" href="https://github.com/codemexico/backtesting-project">View GitHub repository</a>
+            <details name="project-details">
+                <summary aria-label="Project details for Equity Backtesting Engine">Project details</summary>
+                <div class="tile-details">
+                    <p>
+                        A team project at Tecnológico de Monterrey. The engine runs eight strategies across
+                        the Magnificent Seven plus GE and HD, then reports returns,
+                        Sharpe and Sortino ratios, and maximum drawdown.
+                    </p>
+                    <a class="figure-link" href="https://github.com/codemexico/backtesting-project/blob/main/notebooks/entregable2_notebook.ipynb">View the notebook and full results</a>
+                </div>
+            </details>
+        </div>
+    </article>
+
     <article class="project-tile" id="rotary-cutter">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <video controls muted playsinline preload="none" width="640" height="480"
                 poster="Projects/rotary_cutter_preview.webp" aria-label="Rotary cutter dynamics simulation">
@@ -158,7 +179,7 @@
                 <summary aria-label="Project details for Rotary Cutter Dynamics">Project details</summary>
                 <div class="tile-details">
                     <p>
-                        Complete dynamic modeling of a rotary cutter system using the Euler–Lagrange formalism
+                        Complete dynamic modeling of a rotary cutter system using the Euler-Lagrange formalism
                         with dissipative Rayleigh terms. The system is modeled as a set of coupled nonlinear
                         differential equations describing the rotational motion of the disk and blades under
                         realistic operating conditions. The project was sold to John Deere´s R&amp;D Team.
@@ -177,8 +198,9 @@
     </article>
 
     <article class="project-tile" id="exoplanet-detection">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
-            <img src="Projects/exoplanet_transit.png" width="1800" height="760" alt="Exoplanet transit light curve" loading="lazy">
+            <img src="Projects/exoplanet_transit_preview.webp" width="900" height="660" alt="Phase-folded transit plot with a dip in normalized flux near zero orbital phase" loading="lazy">
         </div>
         <div class="tile-copy">
             <h2>Exoplanet Detection</h2>
@@ -200,6 +222,7 @@
                         modern machine learning, visual outputs, and a standalone executable application.
                     </p>
 
+                    <p class="figure-note">The preview redraws the visible markers and transit model from the original phase-folded figure.</p>
                     <div class="links">
                         <a href="https://drive.google.com/file/d/1gtfSsxijIqjPU6zQeXruKEeCfgh9GpUu/view?usp=sharing" rel="noopener noreferrer" target="_blank">Download Application</a>
                     </div>
@@ -209,6 +232,7 @@
     </article>
 
     <article class="project-tile" id="steel-annealing">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <video controls muted playsinline preload="none" width="1350" height="1080"
                 poster="Projects/steel_annealing_preview.webp" aria-label="Heat diffusion in a steel coil during annealing">
@@ -246,6 +270,7 @@
     </article>
 
     <article class="project-tile" id="luminance-meter">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <img src="Projects/luminancia.png" width="880" height="451" alt="CAD render of the luminance meter prototype" loading="lazy">
         </div>
@@ -277,6 +302,7 @@
     </article>
 
     <article class="project-tile" id="packing-optimization">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <img src="Projects/annealing_1.png" width="623" height="605" alt="Optimized hard-disk packing configuration" loading="lazy">
         </div>
@@ -313,7 +339,20 @@
         </div>
     </article>
 
+    <article class="project-tile" id="starwars-middle-battle">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
+        <div class="collage-media">
+            <img src="Projects/starwars_middle_battle_preview.webp" width="880" height="620" alt="Star Wars: Middle Battle title screen in a retro terminal, prompting the player to name their character" loading="lazy">
+        </div>
+        <div class="tile-copy">
+            <h2>Star Wars: Middle Battle</h2>
+            <p>A Star Wars CI adventure set in a retro terminal (I made this in HS).</p>
+            <a class="figure-link" href="https://codemexico.github.io/starwars-middle-battle/">Play the game</a>
+        </div>
+    </article>
+
     <article class="project-tile" id="inventory-and-pricing">
+        <button class="rock-trigger" type="button" hidden><span class="rock-object" aria-hidden="true"></span><span class="rock-action">View results</span></button>
         <div class="collage-media">
             <img src="Projects/demandagas_1.png" width="962" height="383" alt="Demand prediction model results" loading="lazy">
         </div>
@@ -359,6 +398,7 @@
     projects!
 </footer>
 
-<script src="js/project-widgets.js" defer></script>
+<script src="js/project-widgets.js?v=popups-5" defer></script>
 </body>
 </html>
+

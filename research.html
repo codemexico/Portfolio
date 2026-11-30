@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research | Santiago Mejía</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/archive.css">
     <link rel="icon" href="assets/images/cover_2.png" type="image/x-icon">
 </head>
 <body>
@@ -19,62 +20,26 @@
     </ul>
 </nav>
 
-<header class="page-header">
+<header class="page-header research-heading">
     <h1>Research</h1>
-
+    <p class="page-description">Current work in computational dynamics and optical interconnects, alongside a numerical methods preprint.</p>
 </header>
 
-<section class="projects-container">
+<main class="projects-container research-list">
 
-    <!-- Preprint: projected contact integrator -->
-    <div class="project-card slide-in">
+    <article class="project-card">
+        <h2>Topology and routing optimization for WLOI</h2>
+        <div class="project-subtitle">Research Intern, AR2T Thermal Analysis @ imec</div>
+        <p>Working on topology and routing optimization algorithms for wafer-level optical interconnects.</p>
+    </article>
+
+    <article class="project-card">
         <h2>A Projected Semiexplicit Integrator for Dissipative Systems with Configuration-Dependent Kinetic Energy</h2>
-        <div class="project-subtitle">Preprint · arXiv:2608.17198 · August 2026</div>
-
-        <p>
-            Contact Hamiltonian dynamics gives dissipative mechanics an intrinsic action variable, but
-            the explicit contact splittings available today only reach kinetic energies whose terms are
-            exactly integrable — frozen-coordinate diagonal metrics such as the spherical pendulum or a
-            particle on a torus. Dense metrics with momentum cross terms, with the double pendulum as
-            the flagship case, fall outside that class. This work introduces a projected
-            Pihajoki–contact integrator for that non-separable setting.
-        </p>
-
-        <span class="label">Method</span>
-        <p class="content">
-            The scheme combines phase-space duplication, symmetric projection onto the physical diagonal,
-            and constant-friction damping half-steps, with the action factor carried by an exact Herglotz
-            update. It requires no binding parameter, returns the duplicated copies to the diagonal at
-            every step, and confines the nonlinear solve to the 2n projection variables. Under constant
-            friction the step rescales the contact volume ω = dη by the exact factor e^(−γτ) when the
-            projection is solved exactly, while time-symmetry, consistency, and smoothness yield an
-            O(τ³) one-step residual in the contact form.
-        </p>
-
-        <span class="label">Results</span>
-        <p class="content">
-            On the damped double pendulum, spherical pendulum, and torus particle the method is
-            second-order accurate, reproduces the contact decay law, and controls long-time energy and
-            contact drift in coarse or stiff regimes where the Tao baseline and the unprojected average
-            lose the solution. A head-to-head comparison against exact-contactomorphism splittings
-            delimits the niche: where a frozen-coordinate splitting exists it preserves the contact form
-            exactly and wins at matched cost, but for the dense double-pendulum metric the realizable
-            alternative is first-order with a prohibitive constant and the projected method prevails.
-        </p>
-
-        <span class="label">Authors</span>
-        <p class="content">
-            Lorena Loera-Galeana, Santiago Mejía, Espartaco Alvarado, Héctor Medel-Cobaxín.
-            Mathematical Physics (math-ph); Dynamical Systems (math.DS); Numerical Analysis (math.NA).
-        </p>
-
-        <div class="links">
-            <a href="https://arxiv.org/abs/2608.17198" target="_blank" rel="noopener noreferrer">Read the Preprint</a>
-        </div>
-    </div>
-
-
-</section>
+        <div class="project-subtitle">Preprint, arXiv:2608.17198, 2026</div>
+        <p>A numerical integrator for dissipative systems with non-separable kinetic energy, using phase-space duplication and projection. Co-authored with Lorena Loera-Galeana, Espartaco Alvarado, and H&eacute;ctor Medel-Cobax&iacute;n.</p>
+        <a href="https://arxiv.org/abs/2608.17198" target="_blank" rel="noopener noreferrer">Read the preprint</a>
+    </article>
+</main>
 
 <footer>
     publications!
