@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="86" viewBox="0 0 146 86">
+  <path d="M7 7 136 3 142 77 5 82Z" fill="#f0f0e9" stroke="#222620" stroke-width="2"/>
+  <path d="M13 14 130 11M14 62 134 60" stroke="#222620" stroke-width="1"/>
+  <text x="73" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#222620">FIELD NOTE</text>
+  <text x="73" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222620">observe / model</text>
+  <path d="M17 69h3m4 0h1m3 0h2m3 0h1m4 0h4m3 0h1m4 0h2m4 0h1m4 0h3m5 0h1m4 0h3m5 0h1m4 0h3m5 0h2m4 0h1m4 0h2m4 0h3" stroke="#222620" stroke-width="5"/>
+</svg>

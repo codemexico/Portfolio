@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="76" viewBox="0 0 154 76">
+  <path d="M12 5 145 3 151 67 8 72 3 15Z" fill="#e0ed9e" stroke="#1d211a" stroke-width="2"/>
+  <path d="M13 14 140 12 143 60 16 63Z" fill="none" stroke="#1d211a" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="77" y="33" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#1d211a">SPECIMEN</text>
+  <text x="77" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1d211a">No. 027</text>
+</svg>
