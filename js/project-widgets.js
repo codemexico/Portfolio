@@ -17,21 +17,6 @@ document.querySelectorAll('[data-image-widget]').forEach(widget => {
     toolbar.hidden = false;
 });
 
-document.querySelectorAll('.tile-play').forEach(button => {
-    const video = button.previousElementSibling;
-    video.controls = false;
-    button.hidden = false;
-
-    button.addEventListener('click', () => {
-        video.controls = true;
-        button.hidden = true;
-        video.focus();
-        video.play().catch(() => {
-            // Leave the native controls available if playback needs another attempt.
-        });
-    });
-});
-
 document.querySelectorAll('.project-collage .project-tile').forEach(tile => {
     const media = tile.querySelector('.collage-media');
     const title = tile.querySelector('h2').textContent.trim();
@@ -78,7 +63,6 @@ document.querySelectorAll('.project-collage .project-tile').forEach(tile => {
     tile.classList.add('rock-ready');
     trigger.addEventListener('click', () => dialog.showModal());
     close.addEventListener('click', () => dialog.close());
-    dialog.addEventListener('close', () => media.querySelector('video')?.pause());
     dialog.addEventListener('click', event => {
         if (event.target === dialog) dialog.close();
     });
